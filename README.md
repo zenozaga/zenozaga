@@ -22,4 +22,4 @@ For me it's less about *what* I build and more about *how* I build it: I throw m
 
 **[nestjs-hyper-express-platform](https://github.com/zenofolio/nestjs-hyper-express-platform)** — Hyper Express as a platform for NestJS
 
-Reach me: zenozaga@gmail.com · [portfolio.zenozaga.io](https://portfolio.zenozaga.io)
+Reach me: zenozaga@gmail.com
